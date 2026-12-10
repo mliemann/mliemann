@@ -6,6 +6,7 @@ I protect retention and build the systems that scale it, with boardroom judgment
 
 ### Open-source portfolio
 Portfolio examples and templates built on synthetic data. They show the method, not real company or customer figures.
+- **[Automate or Keep Human](https://github.com/mliemann/automate-or-keep-human)** ([live demo](https://mliemann.github.io/automate-or-keep-human/)): which Customer Success work should AI do, and which needs a person? Written rules sort 36 everyday tasks and show the trade-off, hours saved against mistakes customers would see, before anything moves.
 - **[Governed AI for CS: Prompt Eval Kit](https://github.com/mliemann/cs-prompt-eval-kit)** ([live demo](https://mliemann.github.io/cs-prompt-eval-kit/)): every prompt version is scored, checked against policy and reviewed by a person. It ships only when the numbers and a human both say yes.
 - **[Customer Health Score Lab](https://github.com/mliemann/customer-health-score-lab)** ([live demo](https://mliemann.github.io/customer-health-score-lab/)): a health score you can defend, with explicit weights, a reason for every score, and a backtest against renewals.
 - **[Agent Governance Starter Kit](https://github.com/mliemann/agent-governance-starter-kit)** ([live demo](https://mliemann.github.io/agent-governance-starter-kit/)): guardrails for AI coding agents, where every rule comes with a tool that enforces it. Nothing lands without a recorded human approval.
