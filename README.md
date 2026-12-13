@@ -2,17 +2,17 @@
 
 **Customer Success leader in enterprise GRC SaaS who builds the governed AI systems he runs.**
 
-I protect retention and build the systems that scale it, with boardroom judgment and shipping code.
+I protect retention and build the systems that scale it, with boardroom judgment and shipping code. Every public build below uses synthetic data and opens in your browser so you can test the method yourself: clear rules, measurable checks, and a human in charge of anything that cannot be undone.
 
 ### Open-source portfolio
 Portfolio examples and templates built on synthetic data. They show the method, not real company or customer figures.
-- **[Automate or Keep Human](https://github.com/mliemann/automate-or-keep-human)** ([live demo](https://mliemann.github.io/automate-or-keep-human/)): which Customer Success work should AI do, and which needs a person? Written rules sort 36 everyday tasks and show the trade-off, hours saved against mistakes customers would see, before anything moves.
-- **[Governed AI for CS: Prompt Eval Kit](https://github.com/mliemann/cs-prompt-eval-kit)** ([live demo](https://mliemann.github.io/cs-prompt-eval-kit/)): every prompt version is scored, checked against policy and reviewed by a person. It ships only when the numbers and a human both say yes.
-- **[Customer Health Score Lab](https://github.com/mliemann/customer-health-score-lab)** ([live demo](https://mliemann.github.io/customer-health-score-lab/)): a health score you can defend, with explicit weights, a reason for every score, and a backtest against renewals.
-- **[Agent Governance Starter Kit](https://github.com/mliemann/agent-governance-starter-kit)** ([live demo](https://mliemann.github.io/agent-governance-starter-kit/)): guardrails for AI coding agents, where every rule comes with a tool that enforces it. Nothing lands without a recorded human approval.
-- **[Renewal Forecast Sandbox](https://github.com/mliemann/renewal-forecast-sandbox)** ([live demo](https://mliemann.github.io/renewal-forecast-sandbox/)): forecast GRR and NRR three ways, then score every forecast against what actually renewed, misses included.
-- **[Local-AI Workbench](https://github.com/mliemann/local-ai-workbench)** ([live demo](https://mliemann.github.io/local-ai-workbench/)): one task suite, every local model, scored for quality and speed, so the answer can be checked.
-- **[Ops Pane Demo](https://github.com/mliemann/ops-pane-demo)** ([live demo](https://mliemann.github.io/ops-pane-demo/)): a read-only fleet dashboard that answers "is anything wrong?" first.
+- **[Automate or Keep Human](https://github.com/mliemann/automate-or-keep-human)** ([live demo](https://mliemann.github.io/automate-or-keep-human/)): separates 36 Customer Success tasks into automate, draft-for-review, or keep-human and measures hours saved against customer-visible risk.
+- **[Governed AI for CS: Prompt Eval Kit](https://github.com/mliemann/cs-prompt-eval-kit)** ([live demo](https://mliemann.github.io/cs-prompt-eval-kit/)): scores every prompt change on quality and policy checks before a person signs off to ship.
+- **[Customer Health Score Lab](https://github.com/mliemann/customer-health-score-lab)** ([live demo](https://mliemann.github.io/customer-health-score-lab/)): defensible account health scoring with explicit weights, plain-English reasons, and renewal backtesting.
+- **[Renewal Forecast Sandbox](https://github.com/mliemann/renewal-forecast-sandbox)** ([live demo](https://mliemann.github.io/renewal-forecast-sandbox/)): forecasts GRR and NRR three ways and grades every forecast against actual renewals, misses included.
+- **[Agent Governance Starter Kit](https://github.com/mliemann/agent-governance-starter-kit)** ([live demo](https://mliemann.github.io/agent-governance-starter-kit/)): working enforcement tools for AI coding agents so nothing ships without privacy scans and recorded human approval.
+- **[Local-AI Workbench](https://github.com/mliemann/local-ai-workbench)** ([live demo](https://mliemann.github.io/local-ai-workbench/)): benchmarks local open-weights models on one repeatable task suite for quality and speed.
+- **[Ops Pane Demo](https://github.com/mliemann/ops-pane-demo)** ([live demo](https://mliemann.github.io/ops-pane-demo/)): read-only fleet health dashboard designed to answer "is anything wrong?" first.
 
 ### How I build
 - Every change is reviewed before it lands
@@ -27,9 +27,9 @@ Portfolio examples and templates built on synthetic data. They show the method, 
 - **#1 most-used Customer Success AI prompt** at my company (380+ runs); one of ~33 AI Pioneers
 
 ### Other builds
-Some builds stay private because they run on my own machines and data. Write-ups are at **[marlonliemann.com/built](https://marlonliemann.com/built)**:
-- **Multi-agent engineering fleet**: AI agents across several machines, with review before anything lands
-- **Cuéntame**: an on-device, bilingual (EN/ES) story app, consent-first and private by design
+Some builds stay private because they run on my own machines and data:
+- **Cuéntame** ([write-up](https://marlonliemann.com/built/)): an on-device, bilingual (EN/ES) story app, consent-first and private by design
+- **Multi-agent engineering fleet**: private multi-machine AI coding setup with automated review before anything lands
 
 ### Elsewhere
 [Website](https://marlonliemann.com) · [LinkedIn](https://www.linkedin.com/in/marlon-liemann) · English and Spanish
